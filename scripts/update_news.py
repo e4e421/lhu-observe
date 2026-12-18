@@ -8,6 +8,7 @@ import os
 import pathlib
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -52,8 +53,10 @@ def collect():
                 raise ValueError('RSS response too large')
             for item in parse_feed(data):
                 results[item['id']] = item
+        except urllib.error.HTTPError as exc:
+            failures.append(f'{query}: HTTP {exc.code} {exc.reason}')
         except Exception as exc:
-            failures.append(f'{query}: {type(exc).__name__}')
+            failures.append(f'{query}: {type(exc).__name__}: {exc}')
     if failures:
         # Never replace the previous successful snapshot with incomplete results.
         raise RuntimeError('; '.join(failures))

@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/update-news.yml'
+      - 'tests/**'
 permissions:
   contents: write
 concurrency:
@@ -13,10 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: 執行測試
+        run: python -m unittest discover -s tests
       - name: 更新新聞索引
         run: python scripts/update_news.py
       - name: 提交更新結果
