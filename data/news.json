@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-22T19:15:01.075107+00:00",
+  "updated_at": "2026-12-22T23:49:57.324595+00:00",
   "source": "Google 新聞 RSS 搜尋",
   "queries": [
     "\"龍華科技大學\"",
     "\"龍華科大\""
   ],
   "items": [
+    {
+      "id": "d6a372d357f735eac4e2",
+      "title": "產學合作拓展新契機！龍華科大拜訪三立交流導播及助理導播人才培育| 永續ESG - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13R2RLNzlvbGhyYU9KMUJDaXhRVzZIT2JMMS1URWw1bEtUb1JxTG1RNnJyWjhEWl90U3VvVGp6alFDYjE4a0NsTg?oc=5",
+      "source": "三立新聞",
+      "published_at": "2026-12-21T10:38:22+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
     {
       "id": "37315a807919f7173127",
       "title": "討論牆 | 龍華科大銅基鍍層技術揚威首爾國際發明展 獲金牌與KAU特別獎肯定 - LINE TODAY",
@@ -57,15 +66,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LWUVPVDdYaVpERGhvdDUwS2FJRk9hWndOVlFpU2x6OE9aSV9qOFp0cnlvSk5LSnh1ZjZhbmJsc0lsWXpoNVNtUERZOThDREtMSDNN?oc=5",
       "source": "奧丁丁新聞 OwlNews",
       "published_at": "2026-12-16T15:18:08+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "d6a372d357f735eac4e2",
-      "title": "產學合作拓展新契機！龍華科大拜訪三立交流導播及助理導播人才培育| 永續ESG - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13R2RLNzlvbGhyYU9KMUJDaXhRVzZIT2JMMS1URWw1bEtUb1JxTG1RNnJyWjhEWl90U3VvVGp6alFDYjE4a0NsTg?oc=5",
-      "source": "三立新聞",
-      "published_at": "2026-12-15T18:30:56+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -151,11 +151,11 @@
       "matched_terms": []
     },
     {
-      "id": "44a0acee6f683ec4bbde",
-      "title": "龍華科大印尼僑生校友榜首錄取台師大博士班 感謝母校專業栽培 - 崛起新傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93YWE3aFBEWVZ0VHRNMlU5SUVGbXU2UFp5d1A1WWs5ajdsN01SS2haNDFwUXpqWEp0TmhJR1N5d1BLNUs0dkQ2VmdmaXpXNzF0TkFqSQ?oc=5",
-      "source": "崛起新傳媒",
-      "published_at": "2026-12-09T09:03:32+00:00",
+      "id": "bad541cac4fa52581904",
+      "title": "龍華科大印尼僑生校友榜首錄取台師大博士班 感謝母校專業栽培 - 行銷人",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxORVVWT0JsT01aOXF1RkxGUmE5RV9UTTRoRW54aXVlTFhyQWZQRUJ6S3J5N0syeGNwTVoyYllTQkd1ZU40RUhJQ1hrcVZJX1Fod3g3bDJIM2JzOF9ld1dHeGZ1eG5Za09kNlRkSk4zUzR2WmFiYURvV1BfazlUM3dOM2JYc1Y3STA3bVZXRWNJc2ZBcmwzcU8xa3FUbXkxM1VXYXdKZkZCcmVPRDVuNGxSNV9ybHNDanVscHZmVVNpUHhfM1YyZklPeFRfaWVySUY2RWpJR09ld2Y1cDlmLUFVMFJobkdJVVdCdFR0ekwzWWppUU5IUHJROXA4eEJkNjZxMThnWmRTaVluUnhWRXZLREZycEFUQ040elROeEE0RnI5UV9kNXFSZTN2ZlVXUUhWdVU5WFZiMEk1ZlJMVWZqYUdTTXJYdTctS2JOMzBkeEtPdHVJaUpoVGRQelcxYUswTUJtaW9GNUg?oc=5",
+      "source": "行銷人",
+      "published_at": "2026-12-09T10:09:16+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -164,16 +164,16 @@
       "title": "龍華科大印尼僑生校友榜首錄取台師大博士班 感謝母校專業栽培 - 桃園電子報",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTaW5tRkhEclNFQmZacmlweng5bjU0MUlkVWZaNExRNERKTkhHOXhsdjVPc19VTkRYZUtUcW5CUWRkQ1lsc3owNjNDbWQ?oc=5",
       "source": "桃園電子報",
-      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_at": "2026-12-09T09:03:32+00:00",
       "flag": "一般",
       "matched_terms": []
     },
     {
-      "id": "8f086670e7da027c9fee",
-      "title": "龍華科大印尼僑生校友榜首錄取台師大博士班 感謝母校專業栽培 - 樂聯網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJdkI5VXB6OFA0d1BXNGZIbm9sbzNwcEQwZ24xY2h0UnJfUzNMVEVDNjNnN3NYbm44akNQd1YtMlVOV09QUEhhX1VLSQ?oc=5",
-      "source": "樂聯網",
-      "published_at": "2026-12-09T08:00:00+00:00",
+      "id": "44a0acee6f683ec4bbde",
+      "title": "龍華科大印尼僑生校友榜首錄取台師大博士班 感謝母校專業栽培 - 崛起新傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93YWE3aFBEWVZ0VHRNMlU5SUVGbXU2UFp5d1A1WWs5ajdsN01SS2haNDFwUXpqWEp0TmhJR1N5d1BLNUs0dkQ2VmdmaXpXNzF0TkFqSQ?oc=5",
+      "source": "崛起新傳媒",
+      "published_at": "2026-12-09T09:03:32+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -349,6 +349,15 @@
       "matched_terms": []
     },
     {
+      "id": "7efe4dffc30d355b6081",
+      "title": "日本國立高專機構理事長率團訪龍華科大 考察五大科技基地 - LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNS3Y0RkMya2pvVEhIYXZ0dTUzMFJKelp2MzVPTElJdjFKLXlqQ1ZmNmZDbEgyWWp2akJkSjF4VW5qWHpiUXFEcEVPRUhBVkp1WGxTR2JMV09tTlhqSlJob0w5OGcwdGJGWGt4WXo2ZFlqUHBibFY1YUJraUlGQmFVV185VlpRT29aOG00Sk5rb3VLckRRSllPZ3MzaWlZM0NXbkxFUmRxQjBDNW9CNVdfcWl1eV9TUXFfWmo3ZnkzQTJUbUwyZ25NTldJTzQ1VER5MkI4NWdKTzlhRUs1RGh5QzkxLV9qZ2FZVG9OTkFfRU9ZWUNxMU1lM2o1Wm1OTnhraGVHX3loOTFBeno5NjdaWGw5R3o1eksxZ1RPblkzMVVBZFVnVlRpNnozbFZUc3NIZXBnN2dJdzhEV1hMTnZWXzZJcmFwcVFmOXUxeFlfbFNxS3N6Z3lBU0lxMEJ2ZWY0a2p3MFpCN2xYTktUN3VxNFFsUFcta1FleHRlUkVIMU4?oc=5",
+      "source": "LIFE 生活網",
+      "published_at": "2026-12-07T08:51:08+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
       "id": "fe6f019dd291f6afadaf",
       "title": "日本國立高專機構理事長率團訪龍華科大考察五大科技基地深化台日技職交流- 商情 - 工商時報",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9meTFicVZFbm5QTFBoVzU4R2NxS1JMbUVRUmFTTzltYXNENjdNQU1XN3k3aVEtS0kwR2hSXzByWXAyN21GbURVMzlIaVJQU0doOGVmWmhoeGZSNE1ja2Y0?oc=5",
@@ -380,15 +389,6 @@
       "title": "日本國立高專機構理事長率團訪龍華科大 考察五大科技基地 - 享新聞",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yRDZjSlRnYmFqV2ZUNGxwS3l1RTRTQ0Q0MjdGUVhGLS1OMHhPLWM2THJOeHQ1dkZwY194LVVtbjczR3locl9KbGtMdFU2QQ?oc=5",
       "source": "享新聞",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "7efe4dffc30d355b6081",
-      "title": "日本國立高專機構理事長率團訪龍華科大 考察五大科技基地 - LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNS3Y0RkMya2pvVEhIYXZ0dTUzMFJKelp2MzVPTElJdjFKLXlqQ1ZmNmZDbEgyWWp2akJkSjF4VW5qWHpiUXFEcEVPRUhBVkp1WGxTR2JMV09tTlhqSlJob0w5OGcwdGJGWGt4WXo2ZFlqUHBibFY1YUJraUlGQmFVV185VlpRT29aOG00Sk5rb3VLckRRSllPZ3MzaWlZM0NXbkxFUmRxQjBDNW9CNVdfcWl1eV9TUXFfWmo3ZnkzQTJUbUwyZ25NTldJTzQ1VER5MkI4NWdKTzlhRUs1RGh5QzkxLV9qZ2FZVG9OTkFfRU9ZWUNxMU1lM2o1Wm1OTnhraGVHX3loOTFBeno5NjdaWGw5R3o1eksxZ1RPblkzMVVBZFVnVlRpNnozbFZUc3NIZXBnN2dJdzhEV1hMTnZWXzZJcmFwcVFmOXUxeFlfbFNxS3N6Z3lBU0lxMEJ2ZWY0a2p3MFpCN2xYTktUN3VxNFFsUFcta1FleHRlUkVIMU4?oc=5",
-      "source": "LIFE 生活網",
       "published_at": "2026-12-07T08:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
@@ -538,6 +538,15 @@
       "matched_terms": []
     },
     {
+      "id": "f5bb462f386283b449de",
+      "title": "校園通職場！龍華科大搭起人才媒合橋梁 13校友企業回娘家攬新血 - 桃園電子報",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TW83cWRma2hjUHp0WE1CZmpxV0tpX1Y0SkZOLTlpT2FXSE5pd3hHMjlxYjdlSXNUNmdVQXo0NkZadTJoWFdOcEJWWFU?oc=5",
+      "source": "桃園電子報",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
       "id": "869c370ac8b372b62e63",
       "title": "龍華科大永續治理獲肯定 首參永續大學獎摘銅 - 品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVlRzR1R4aVF1YnNEMlAtT21xdFdXbU9TSjhmWjJBYUtkeDFXdjU2WGpCdmhYckY0azlsVzBwMHo1SDNadEZ3Z195NzlsYmc?oc=5",
@@ -615,15 +624,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wMmVhblVCTVpWQ09sNzdRa2NCNm43TkJ2bm1UT3Q0SDA5RmhhTDhiMXpNbGV2U2Vic2gyOWJMS0doeUEtZl9ndDhDNktrVThqOGl3NFl1N05TZw?oc=5",
       "source": "經濟日報",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "ef955b953e58b3a65a8b",
-      "title": "龍華科大辦學績優吸引哥倫比亞參眾議員參訪 聚焦台灣技職實作 深度探索半導體與5G培育基地 - 台灣民眾電子報",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FZkJOZy15ZDFpWjdwcWVpLVhuRlg0Wk9EOFRmOWFUOEJGUldWcWtFSThoUUlCMktYT0pLN3JuMklsVkVSbkg5bA?oc=5",
-      "source": "台灣民眾電子報",
-      "published_at": "2026-11-27T14:48:13+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -853,6 +853,15 @@
       "matched_terms": []
     },
     {
+      "id": "640e7325ffed9b5ece1f",
+      "title": "龍華科大展現餐旅人才培育成果 國際青年創意美學競賽勇奪23面獎牌 - 勁報",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtTV9BQnI0WlZVVkxxN21saVdpemd2VldmamlBczkxSmtpV1lxQ3NFOUJ4VzhrQUZha3VjTlhNQzhuWXZ6RUFkNUVadlFGc1NiOHNfX2prUXVDdU0wZzczRQ?oc=5",
+      "source": "勁報",
+      "published_at": "2026-11-09T06:47:16+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
       "id": "52436e34a9b7f5a51569",
       "title": "龍華科大動畫創作《錢規則》傳捷報！獲六項國際影展入圍肯定 - 勁報",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jVUhsR3k2c25pX19aYV9GT1lXcXV3MXFHaTVVUS11SFgySlRmOGRTcGJyN1haSWlxVFFuVTJqRGlZcGE2MnRFdEJlR3RYS2xrcTZPcnNJWWtWZzJRbnJzdE1hX01MTEs4YWxqc0lRZw?oc=5",
@@ -876,15 +885,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWRE9sMlFkT05CbGloVWxQYnVLVFBnNTBmU3Vmdmc0ekpmN3o3bGFCWEN1Wkw0NklTTzFCMEZ5S0UyYVp5NkRDYm05RGltb04temlIRmdwUXEyZmhIU2xFU2lPOWhuWTk5NVNhMFFLZw?oc=5",
       "source": "勁報",
       "published_at": "2026-10-27T07:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "b2433e7249ca729a3863",
-      "title": "龍華科大展現AI實力 橫掃元宇宙創作賽 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdWxEb2wzbW0wZmhwQ3pKZzhUazRwSFM5NWtNZW16UkhEa1Z5YWU1TXMyZkdySFBwcEVsekE2V3V2emZPQkl4allwck5TNF9jTFdjMGJycWlzXzJXLWp2enpWYm00TE1wcjlDY1NQaUlxVHNLUzJDWGxfbFJYUTlUY28wSDJnS1BUWjRPcVRxUGxuVi16WkpGb0RQanU0aDYzeW1MSjZiWmthUmNoQklnV3h3UWpXVjRnV2QxMHdsQ1dOZzFzZjEzSTVpWXlNamZPa3llUHhuNUFWdFRwYUhZYkFZZmRGNUZRZU1rNWVQckx3OVNlNVRTVFFXWlZuUWp0WHFUSlJZZ296WnAyQ2ExSEIzUjZ0Umc?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-10-22T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -993,15 +993,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UdmlaSFVzTkh5S0MzemM0azhaQS1TNG9SU1FULXhKanNIVGZxRFZqVnl2WEp6MFpkdkpkb2I0TFhSTjZQTlFaZWN6bkduMlRwSU9lX2tSUzlsb1Q3eWJKUTZCdEE3NHNLLURMc3FBUQ?oc=5",
       "source": "勁報",
       "published_at": "2026-10-09T07:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "b31cb8a0c437068e02ea",
-      "title": "龍華科大十二項發明參展創新技術博覽會奪佳績 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOZ3gydU55WGtZMGRJYVFIdzlIQ1BlbUVJY2xPRi13Vm95dW41b09SR0hsZUhybVlBNVNEZnZkYW81WGNjcUxaMHdEa3dzOHZhLXJOa0V4SHJKa0lQM0hyWDlaREo2SlRTb3c4OG9WR3dONG5qTHJudFd4bk9XdmNESEdnQU15SUdNc1o3MkwzczNwNmp3WXZvR0hJX2p5TndSdzRITnItZl8xeVR5X2ExRkU0Ry1zY3NLQmtNenA0VDMyZWVaRlhmMXE4d0d5VjFpbkhCNUNscXZGYzlPaDUwYzZNU2R0VGhEaEhUVnJIUW5IVkg0TllwMkVYWm1YeUhUcVZvZ19EdXdIUHlNVUhlY3NyNXBScHB2aVU4NFctbzRJQkQ5VTZDWHRlY2ZZYjFBYTVsMVlCQ1M2RUQza0pPbE5wZ0JzdlBRYlRzdlp4dw?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-10-07T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -1156,11 +1147,29 @@
       "matched_terms": []
     },
     {
+      "id": "350708a649febc3c7b1e",
+      "title": "龍華科大教育部TAICA成果亮眼 全國26位認證占3席 全國雙證書僅4人 龍華占1席 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNV1FtaXVwZXJSemIzR3dRMUVJN1BzTU1VTWJPak5DT2ctQmdMeUtRUnM0SDI1T01NU1hwbDRiZGdtSDF2dHNPMmhJQzBrZS1WWks2MzBHTVZ4aFIwX18zYnRrc1BmbERtcWxrSVVXZzFwQVV0Rk9qNGd5TXJJb0ZwY1RMeG8tWFdEb2FQeUpQRVVTbXQwbXB4ZjdGSmtTcWg3NHZJbDZHcGhoN3I5eWNwTldsb0I0NDRBaTBxcFpySjhkc2xrZG90eGRXS3JqbDA4QXdoTS1HUWNpVWtNQWVhWFFiR1R5LTZ5SkNtMUp1aDZsaG9uRlIxb2JCeUozaTc5TjMxX191RFBJQ3hLd05wWkxCczhOSWFsLTFSc2h5WDduNGE0dE1GeWxvU2sxbmtJbDhWOVlSeko5WlRyMjBHSHN1ZzM5WHhDTGRMb0dnUlBqSm9WNENScElqSV9hcWZ5RmpoSGN1eE1DNkJaU1lVYXJlNGRCMEVBaU5VYlVQbThLVzFuRTBhNzZpdHp6WlAwcHBRVkJUSHc2bmZLUEtxdHlzVWhEUzNuTFpIZ2ZvVFFvU2VORlpVZE9wenFLQ042?oc=5",
+      "source": "Yahoo新聞",
+      "published_at": "2026-08-25T07:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
       "id": "7a09c4e82d64547dd986",
       "title": "龍華科大勇奪桃園設計獎4項大獎 - Yahoo新聞",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR0NUUEliUmFmNXVPWDFxRWo4U21rUHNlblFjVG9fU2dpRS12aHZzd2JjLU5QVjAxV1F0WVVPczZkYjFHcnU2SVFpamt1emw5TGF2Q1MwRFByRFMzWTFleDI1eERqOGhwYXZvUnYzYmFkenQtZ05Uak5oTHVsbVpmNHE0cjBtWGFVMXQzMjk0RW5qay1NVlhDNVlobm93Mld0OXJBRUxMV1lfU2J3UjVxVXBvLVoxRkx5QVNOWWQ3QURDRHVQOXJlOTZUYlRYQU5ydHZYeld4Y2tGQzlnX0lZQXZFNDBfZmEtTmx4TFdZYXNXSUt4dW9GZUZIV3I?oc=5",
       "source": "Yahoo新聞",
       "published_at": "2026-08-22T07:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "6ff00c9a52a47369a0b2",
+      "title": "龍華科大獲「桃園青創力競賽」16 獎項 展現技職硬實力 | 產學研訓 | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53NmRYVUlBaGJwbjJtcVJYWEJQU0dyZE9udEZIX0F0RlNKLUVGV2lObVhYdVJrOC1VSG5ma3BYWGE3M1R4NWoydGN6UmpTb0lEUHN0OXExQzMxdw?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-08-05T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -1215,6 +1224,15 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiMWpFT2xTU2VIMU1EODJHQy1uLTFUcVdGeFJYNzUyMjcxNGpYUElUUkJjNnljYW5oUFVielB0Q3VwNXVia3E0d0dyQkh4ZUxMTmcycG11aGJNZw?oc=5",
       "source": "經濟日報",
       "published_at": "2026-07-08T07:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "5f05488b3e4586f554bd",
+      "title": "龍華科大五專部電子科班級 近三成錄取頂大碩士班 | 產學研訓 | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00QXFBVWlwN0NzLUVJT0ZzWlNHcUREV2k5eUdzY0ZDNnhyT1lVNHdOUG1HSzhLZEotYmJVSUV0VG1SY2UtU0FyS3RxeGtCc1dpWVNVUHBWSS11QQ?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-07-07T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
