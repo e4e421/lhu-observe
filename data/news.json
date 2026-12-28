@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:02:09.194404+00:00",
+  "updated_at": "2026-12-28T18:57:24.217224+00:00",
   "source": "Google 新聞 RSS 搜尋",
   "queries": [
     "\"龍華科技大學\"",
@@ -7,20 +7,38 @@
   ],
   "items": [
     {
-      "id": "257ad09fd6f9f2a7fc64",
-      "title": "龍華科大原民文化週 師生親炙布農工藝與祭儀 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOV0NQU2hZR3g1ZzlGX2JsTmhSdUNKNnFTYXAzbFRaYW9uaThMT2FMQzBGS1VEdU9VUDJ4ZVBkMnJnNU5Kak94eFFtNWVodEhvSHFhTG5IU3U2VDl4UGtGQmZwZi1aazVKR19jbWZJaDRQSTNFNUY3aVJOTEEtRmhPT1d6eXlhX2ZXY1I5OW1VYk4xZDdDZVdXcWdZZVRmOE5PN2x1NEloYm05TjVSR3RSLUxWRm9LYnhZc1JXZmliM2c1dW9ZMmRuYWpnTFhnYTdyVHJEOEpZVTBfRW1LZjJ4bEtkeWpQNHpsU2UzcWlMY0RQYlFYeFdnSnU2LW15RWdfQ1I2STlrY1ZoRlZaeWJGNXR0bm5lWUlJeklJN0hzZlFjeGRUZzJEYjh3WVJJR0tiLS1IU0VFaTQ1SnF2UzMwUkhQVzM?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-12-28T06:58:08+00:00",
+      "id": "bfabecb228d754b7f6c7",
+      "title": "討論牆 | 龍華科大「原住民族文化週」登場 帶領師生體驗布農文化 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nMk9iV1E2TlF5REdIVHpiWGY3NTIzZ3pRUlpGZ1Z4NEN2UGlqSmJYMkotZnZlZlM2YzRQdTc4MmRCdnJFVVNmUjdab2RfQTlqQ1lJaUxTVlZpdFA2QlFtUVNRZHE?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-28T08:04:14+00:00",
       "flag": "一般",
       "matched_terms": []
     },
     {
-      "id": "2291a0702d0ee407cddd",
-      "title": "龍華科大「原住民族文化週」登場 帶領師生體驗布農文化 | 勁報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vUzMyQmY0bkdfb0JiRVQ1enA3NlpBVEptOHVWdWZQZ19lZElldnIyWEE0Zm5WQ2Z5YUhtVnRDaU9Oa2FLZmRVM0VwT2VXUktVRC1XWDJ3?oc=5",
-      "source": "LINE TODAY",
-      "published_at": "2026-12-28T06:37:51+00:00",
+      "id": "ff954ce1f72ec103ada8",
+      "title": "龍華科大「LUMAH山林的呼喚」四天吸引300餘人次體驗布農文化 | 產學研訓 | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14RUJ2REp1Q0UxRzJVeXUyZWZRTDhiVnZOTlJ3RzU3QUNaaXlrTkpJbW1JSmVRMktQTkxYTzI3R1NCVnZxU3Q0NXZzWFZRZk5Gb2hOVVMzaFN6aFZuVWlRMTVpdWRFNm9ZS0FRaDdZMUh3RGpv?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-12-28T08:01:50+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "257ad09fd6f9f2a7fc64",
+      "title": "龍華科大原民文化週 師生親炙布農工藝與祭儀 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOV0NQU2hZR3g1ZzlGX2JsTmhSdUNKNnFTYXAzbFRaYW9uaThMT2FMQzBGS1VEdU9VUDJ4ZVBkMnJnNU5Kak94eFFtNWVodEhvSHFhTG5IU3U2VDl4UGtGQmZwZi1aazVKR19jbWZJaDRQSTNFNUY3aVJOTEEtRmhPT1d6eXlhX2ZXY1I5OW1VYk4xZDdDZVdXcWdZZVRmOE5PN2x1NEloYm05TjVSR3RSLUxWRm9LYnhZc1JXZmliM2c1dW9ZMmRuYWpnTFhnYTdyVHJEOEpZVTBfRW1LZjJ4bEtkeWpQNHpsU2UzcWlMY0RQYlFYeFdnSnU2LW15RWdfQ1I2STlrY1ZoRlZaeWJGNXR0bm5lWUlJeklJN0hzZlFjeGRUZzJEYjh3WVJJR0tiLS1IU0VFaTQ1SnF2UzMwUkhQVzM?oc=5",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-28T07:19:37+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "336011a841c650ba5fc1",
+      "title": "龍華科大「原住民族文化週」登場 帶領師生體驗布農文化 - 勁報",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56UF8xZHpNTnlUQ3I3VHI5LXdnQVBROHBqN0JvNjhJSmI3Qmtqa2xsYWFYTUdCRzh2UHU5VUE2bE1JZXcwN1FNRXk3aTBDNDlZdzl2WE1pX0lxX2RqNlNHMQ?oc=5",
+      "source": "勁報",
+      "published_at": "2026-12-28T06:41:13+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -39,6 +57,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOYmRNdTJwSlRiem1PaklEY2x6c2wzR1pFYUpSdHpEbUprWEcyNzZTQ2oxU3pjLXJDX3cxeWI0aG5sYl9yb1NnTVdSWUFjdnJRU3luSDZ6WUdLWl9COW5jZ3BaMTE1UGF0R196enh2dDhIRm51aVhIVTlYMUhfVkZ2ZU5XRkQ5Wl9XbmhXbjJKakFwSWZOdE91alRNbHVmWVFiNF82eEkzUDJjcXdBdHlLMnM5QVlHNk1KT3EzYmVTMUhHN2FwbmJGRkJNLXVENWJWTUtVUTdGdXVSekEyb3ZKcEZZSzFCeENKZS1FcWFjcnl6cGd6N2s0OGlIUmF3QnFlZTc5WFQ3YVBhWnJQS2JTeFJWc1BlV3RKVE9HNFZFM3NMdk16NE1taW9tOG9ieFlXQWFGVlhMNDNXbmR1SU16aGtIQ0MtRUV2YXdsTmxhOGp2RWdnMnFhWGJySzlMdlJLdGVSZEh6RnM?oc=5",
       "source": "Yahoo新聞",
       "published_at": "2026-12-28T03:17:18+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "8b5726457feaba2c4e97",
+      "title": "龍華科大原民文化周玩出新體驗 攜手部落工藝師交流傳統技藝 - newsdaily.tw",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rMDZQUHNoYTlqOGRiWFU1UVhnVGV3aE5qZkpncXNQZDlabFRTR3FyXzlIdXpPSDdkLWVYWFhwWk5VQ2V0ZnVZT2xmWWIxUQ?oc=5",
+      "source": "newsdaily.tw",
+      "published_at": "2026-12-28T02:26:05+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -88,15 +115,6 @@
       "matched_terms": []
     },
     {
-      "id": "9b589c30713ea9c7950b",
-      "title": "龍華科大學子展現產業實務創新力 民生電子國際研討會競賽奪6獎 - newsdaily.tw",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11Ujg0UXFXbFl2ZHRRRmlSYXB3OVBaYWpwYkx3THhOdk1GejdlV3UwdmozYmNPZlg0cVJibFRaU3BpLVFSQkxkTlhlZ0hNQQ?oc=5",
-      "source": "newsdaily.tw",
-      "published_at": "2026-12-23T07:21:38+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
       "id": "f50f85cffe3e09430be6",
       "title": "龍華科大學子展現產業實務創新力 民生電子國際研討會競賽奪6獎 - 崛起新傳媒",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HM0RCN1A4bWRJenN0ak9TWFlMT1dBMFZWZ25ZR3dtWXBtWXVGZzM4bi1kWVNxZk9xTFd1UUlvWU5raDRiNU5tN3FOcnBMOTZhMnFoYQ?oc=5",
@@ -106,11 +124,11 @@
       "matched_terms": []
     },
     {
-      "id": "f4541d3efb975318d6c2",
-      "title": "龍華科大WCE競賽勇奪六獎 展現ESG與智慧製造實作成果 - 勁報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zRWc3eks3eTRVSmRhMnd1UDJ4YjliTjlUTmlhOVhscFZHWVRzSzBNLUVjTU95U21SbmZrWEM2UzFsdFBHUWxYSU5PRWhHMDhLZmNJMkFWMEpheHZaX1N5Xw?oc=5",
-      "source": "勁報",
-      "published_at": "2026-12-23T07:13:25+00:00",
+      "id": "9b589c30713ea9c7950b",
+      "title": "龍華科大學子展現產業實務創新力 民生電子國際研討會競賽奪6獎 - newsdaily.tw",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11Ujg0UXFXbFl2ZHRRRmlSYXB3OVBaYWpwYkx3THhOdk1GejdlV3UwdmozYmNPZlg0cVJibFRaU3BpLVFSQkxkTlhlZ0hNQQ?oc=5",
+      "source": "newsdaily.tw",
+      "published_at": "2026-12-23T07:21:38+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -129,6 +147,15 @@
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUmotZVRaT2RnWFVIUUM3OTc4X01WekhlU1hpOXNlcHF6YXdJVUZFajBoYTJWX3RoMHNkOHYtUldHbll6VU16N0JEMHlxa0M5b2tjcHZ0cDEteWRtRkJwSWlmbDBHNGVoRFg3MUotYWhvUmwxaHRqblQ3V1VETTBvZGNPbVlENzFyTTB3UXUwLS1nN3VmdGJPaXBoMGFlcUNhSHhYRy1zVTJkaFZlbUFmSUJpTldmRzAtWXdwSzA3YjRDVmZDb1JaMmNPMHJ0RkF6eVJUVkU1VTFKMlJTbGU0NzZZZ1dhVEZXdUxMWXplQzlkUjJTY2ZieVVWaE1yX1g0cURjMmo3bTd4Ujc5MlZYckVoTk12VjVLSGlnWnF3U3RKdS1pT1czajNMclZxOTRXd2xZU1ZsckRsS3Z6eG9EczlqYjJ5cTB2?oc=5",
       "source": "Yahoo新聞",
       "published_at": "2026-12-23T07:00:26+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "62b0abb5626d188f1016",
+      "title": "龍華科大工管系國際競賽獲六獎 ESG轉型研究奪金 - 獨家報導",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNeUFNam5YbHB4V2dJZUJtbUM1RENEOF9uSWFkMVNzdnBYYjJuczFjZnhGTEpSUUQyZUVRLUNEYnFNZ190dXVQeDhxTDB5UHViLTN5bU9HbU5xYWp2MG1MTVh6VFZTdHJuZ2dRSEZhVS1JLU01MjdIZEEzdDJsZWxRNlRhN1VmX2xmdElFMTg3amg1bW0yNnBvSmZhRzFTQXJKYXpOR3RwcU1FelhPYUYyYktzMG1qZ3RQRjV2ZTk1elI5U2tNM2JteW55VWFlRkNTOWUxbWNrZnVmYnI4ZGRDQy0xd2ExMkhjazREWS1MdkxVSm9lelFoYThXbVFWNVJlZ18zZXNWbHpNRldFa05UYzBuVzFFLXo4NkN2NU1KMzRxUG5Rb0pQU0tpb2tzYWZ0eUZRS1R0bGc3NTZHZmVXLUx5enFESjMtNmJSRGhySlRPWnpTUHc?oc=5",
+      "source": "獨家報導",
+      "published_at": "2026-12-23T06:55:19+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -173,15 +200,6 @@
       "title": "龍華科大校慶表揚傑出校友 3傑出校友展現企業領導實力 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80RkNoSkNBVnBvZHJYUGpDNVRLM2I5RXNvQkVQZTRYY3ZnSzF1dmhiU3ItQ09oYklpbEFGcEVSc2NQR185NEpOODJ3NFRJX0hHaXJqcFRzTTNubUtrczd5M1V3N1F5TlZBVDVHV0NR?oc=5",
       "source": "中時新聞網",
-      "published_at": "2026-12-13T08:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "fd47655432918c3163f2",
-      "title": "龍華科大57週年校慶 表揚三傑出校友 產官學攜手布局AI與半導體 - 享新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aRjlaU1EzUXVTZnNabDU5VlZCYmRPQlZzNzBKYW9GXzNKX2FFTnM4QWtoMVF1eTQ5VEF0TlpiWHliRFdnNWVOOTdPempQdw?oc=5",
-      "source": "享新聞",
       "published_at": "2026-12-13T08:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
@@ -291,6 +309,15 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMkNZNU9yLThXTzRlSjVrTGc4eGtZRVJmcWJpT3VfYW1IV0JIOWg4NDRZOUxnSVBmMUx1ck1tbWNOQ2UzZVdxMG9JUkV3Q1YwdDBzRmJjTU9VYThDdnVUMUdVNVk1MVA2NWp4VFBBMjFLdw?oc=5",
       "source": "wennan.org.tw",
       "published_at": "2026-12-08T12:05:08+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "51765e6e0576ea7f5717",
+      "title": "龍華科大銅基鍍層技術創新 2026首爾發明展一舉奪金牌及KAU特別獎 - 台灣民眾電子報",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mZ3JrSXFQY1JtYUpKODlYUGJtdjBnTlRHQzl3RHBJTlVnNER4bVgyYzRZOG1yVVpvYjl4TkRQM1BuMW5KSzhkWg?oc=5",
+      "source": "台灣民眾電子報",
+      "published_at": "2026-12-08T09:42:04+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -434,15 +461,6 @@
       "title": "日本國立高等專門學校機構與龍華科大交流 考察半導體技術培育基地 - 獨家報導",
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNZEYtR2lUVHVyTkRpMEJWb1hVQkpucnRTRDN3YUxtYndvM2YzaHh0VU5jNFlJV2U5SWloMHo2emFMeGRmZS1VRUxqdHQtZXBwR3I2SF9WelExZDVIdWtuWmJqNEtxOTR5M2t6ekEyWnRDNnJXUVZoM2Y0eWxBdm1BSGlHdEJzLUk3ZTBVQURIaUxLaHFObHFqOHJRcGpTVG5rOUtCUE1VNFZfSEt0cGpOSjJUYVR6X1lQQkRia3hyVk1VbTA0bllqVVI4SF92RUZydE56SWR6Z2RuU3VQNGRJQVVsRnZSZERKbXdnU2lMWVlEU3R2cTRGUVlrd0RVVm1lSXhsRFFhaHVDMUFRRnVFei05cENTZS03MjU2T3R2YjRVTkJMMFlMbWQ4OTVGWGtMdWpWMThaWlRWdlNNM1JiZFNTUVVLTVI5TUdFS1d5QnFxNGlRRjVYX2cyOA?oc=5",
       "source": "獨家報導",
-      "published_at": "2026-12-07T05:21:28+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "a43f7f30569dc9e194c0",
-      "title": "日本國立高等專門學校機構與龍華科大交流 考察半導體技術培育基地 - newsdaily.tw",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83UWh0ZUNtcDhSVjBweE9NYWpGYlJtNzhUbm1sZktmRVZIOFZSUjRFcVNFdzRPVkh4SDU4Uk10ZGpNSmMtaXllRU5LYndjUQ?oc=5",
-      "source": "newsdaily.tw",
       "published_at": "2026-12-07T05:21:28+00:00",
       "flag": "一般",
       "matched_terms": []
@@ -988,15 +1006,6 @@
       "matched_terms": []
     },
     {
-      "id": "c59b177d7b0a93e8af26",
-      "title": "龍華科大同日迎美國大學、產業集團與台商教育團 聚焦AI半導體人才培育 - 勁報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRcEVwOEcta3FOUnVnYS1aM2RFMklsTVdQZHB0a3VCeV9lbS1xTzRPVW5xWHd5Z1hidWRIdlI3cmlnZWQxcHFiWG5aY0U3a0tCSXhhRjEzd3A3MTBwc1diaUpaQ055MTJpRzkzdlRJYw?oc=5",
-      "source": "勁報",
-      "published_at": "2026-10-02T07:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
       "id": "72ed17511cb7f312a3fa",
       "title": "連戰18小時！龍華科大賴柔羽首戰全國賽 工業設計奪第4 - 桃園電子報",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzalVZOXYwdTVUQ2dORERUNnE3bW45bU9SY2dqWEw5OUhGVXdVb0NNcG5qUVN3U0l4a3FtUWQ5NTdRVFJoYl9PRE1PNjU?oc=5",
@@ -1083,6 +1092,15 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMkZTWWV6QVZJU3JIZzNscnFTWWJ4MGtmdXVKZmtfVXJLdVJpWm9vSkM4dXJKU1RvWm95RnFCQ0dmbGNQV2lKZnc4ZWdpOXU4ZmJyczgwbUxnUQ?oc=5",
       "source": "經濟日報",
       "published_at": "2026-09-09T07:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "3008597c354976c25ad2",
+      "title": "臺美半導體教育聯盟訪龍華科大 共同見證臺美高科技人才培育新契機 | 產學研訓 | 商情 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vc2RDblNXZmhqSE9zMXZoS1pfNGdfckRhM3RzamRPNzZaT2REOTVaVlNMTEpScG1sVE9zbEtBV05XeUhmLU0zcFpKeUsyVXJHUXB0ZGpHNW00QQ?oc=5",
+      "source": "經濟日報",
+      "published_at": "2026-09-08T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
@@ -1199,6 +1217,15 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BOU1ZM0czTTJuU3JrbXF1TjdsWlNyZkhmSy01ZUpLYkxvYlRBVlc5YVRsSENUWmdJV245eEF1Sm51WDVCSGlWREtqbEJiVkVMcl9QeGd2OHVFc21OMFJN?oc=5",
       "source": "工商時報",
       "published_at": "2026-07-23T07:00:00+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
+      "id": "95812f39a422fb06ab88",
+      "title": "科技有溫度：龍華科大USR計畫讓受助者成為賦能者 - ESG遠見",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rWmRpMEFWcE1DSGsydGJSRWRMc1h5VE94cWRNWGRYWHhnOHUyUUcwcnBvTS1WSW1CNUd0anVZeWppU1BCOFVSUGlTclhnZw?oc=5",
+      "source": "ESG遠見",
+      "published_at": "2026-07-16T07:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
