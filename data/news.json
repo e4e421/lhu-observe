@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:42:16.819124+00:00",
+  "updated_at": "2027-01-02T03:25:26.786993+00:00",
   "source": "Google 新聞 RSS 搜尋",
   "queries": [
     "\"龍華科技大學\"",
@@ -169,6 +169,15 @@
       "matched_terms": []
     },
     {
+      "id": "f50f85cffe3e09430be6",
+      "title": "龍華科大學子展現產業實務創新力 民生電子國際研討會競賽奪6獎 - 崛起新傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HM0RCN1A4bWRJenN0ak9TWFlMT1dBMFZWZ25ZR3dtWXBtWXVGZzM4bi1kWVNxZk9xTFd1UUlvWU5raDRiNU5tN3FOcnBMOTZhMnFoYQ?oc=5",
+      "source": "崛起新傳媒",
+      "published_at": "2026-12-23T07:21:38+00:00",
+      "flag": "一般",
+      "matched_terms": []
+    },
+    {
       "id": "a9a2b9adac88f459f345",
       "title": "龍華科大學子展現產業實務創新力 民生電子國際研討會競賽奪6獎 - 桃園電子報",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01RFRyeElzNWR4NnB2SDdjQ0JRS1A4Q1dsRWRaWS1TMUhNVVUwSzZVaTB2Q19jU09xUzZyS1FPMVQ3cDJqNXdSYVh4NU4?oc=5",
@@ -241,19 +250,19 @@
       "matched_terms": []
     },
     {
-      "id": "3996a3c51bdbe95e974d",
-      "title": "龍華科大歡慶57週年 產官學齊聚見證AI與半導體辦學碩果 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQS14aURGdVRwZUM5endUZjRBdDFKcXRLcXNzdFJ0LVdRNXg5NzRwY0QwaWFLVC1PX0JITTYwclg5UkZXSVktM2RqSWhCdEJXYUVkT2d0NGkzWVpLRGd2N2FXNTMxRXBuN0xQVzF1Yk4zYXNZM1podGxGSXM2MUwtWlRqSFNtbVp5UmF5YW41WnNQdlA2b1o0Z19yY0lUbFM5X1J5ekNFQXpKSFd0d3BoSHBOZ3lFR1dUcnRFRnNreXhfRWtieGZBS2R6QnVBRHNaY2Q1Mjc3cGdReFptMG91X3kyQnlXSW9hNzVMNzc5ZXJzS0VieXdzWVdJVE92V1BqakdrTDdlU0FMRFJ5bTFrNHRISFdXRTFkS0w5VnNSdjF4Uk1KMzFvUWhvOUVPVF9Ob0M5aXg1aG1xS1gxVHphbDgxQmpiZk5CaUExN1BwZVM1UEdNeVl3dHZIMlI0TmdHeFpWWUpyQ0ZvS3JJa3c?oc=5",
-      "source": "Yahoo新聞",
+      "id": "20bf57007ee16257ee09",
+      "title": "龍華科大57週年校慶表揚傑出校友- 商情 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3a0ZfV1FMTVRScEVscXhneW1JVU1EYm5PTUNRMm9TcUxFdXJFY1htTDVhV2ppZ0RDNGVUQXJsUVE0YVpsNTV5TmtyVVVzQVRrWk9MbjBieXdXUUw3Sk9v?oc=5",
+      "source": "工商時報",
       "published_at": "2026-12-13T08:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
     },
     {
-      "id": "20bf57007ee16257ee09",
-      "title": "龍華科大57週年校慶表揚傑出校友- 商情 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3a0ZfV1FMTVRScEVscXhneW1JVU1EYm5PTUNRMm9TcUxFdXJFY1htTDVhV2ppZ0RDNGVUQXJsUVE0YVpsNTV5TmtyVVVzQVRrWk9MbjBieXdXUUw3Sk9v?oc=5",
-      "source": "工商時報",
+      "id": "3996a3c51bdbe95e974d",
+      "title": "龍華科大歡慶57週年 產官學齊聚見證AI與半導體辦學碩果 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPQS14aURGdVRwZUM5endUZjRBdDFKcXRLcXNzdFJ0LVdRNXg5NzRwY0QwaWFLVC1PX0JITTYwclg5UkZXSVktM2RqSWhCdEJXYUVkT2d0NGkzWVpLRGd2N2FXNTMxRXBuN0xQVzF1Yk4zYXNZM1podGxGSXM2MUwtWlRqSFNtbVp5UmF5YW41WnNQdlA2b1o0Z19yY0lUbFM5X1J5ekNFQXpKSFd0d3BoSHBOZ3lFR1dUcnRFRnNreXhfRWtieGZBS2R6QnVBRHNaY2Q1Mjc3cGdReFptMG91X3kyQnlXSW9hNzVMNzc5ZXJzS0VieXdzWVdJVE92V1BqakdrTDdlU0FMRFJ5bTFrNHRISFdXRTFkS0w5VnNSdjF4Uk1KMzFvUWhvOUVPVF9Ob0M5aXg1aG1xS1gxVHphbDgxQmpiZk5CaUExN1BwZVM1UEdNeVl3dHZIMlI0TmdHeFpWWUpyQ0ZvS3JJa3c?oc=5",
+      "source": "Yahoo新聞",
       "published_at": "2026-12-13T08:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
@@ -475,15 +484,6 @@
       "matched_terms": []
     },
     {
-      "id": "0b2927c703a4814e3432",
-      "title": "日本國立高等專門學校機構與龍華科大交流考察半導體技術培育基地| 桃園電子報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XaTNCQXlSYW1NXzZWWldQUGhILU5OcEZscHFFdDhjdFhTN3ljd0kzR2pXdG9BZ1g0TmRwVzFReWVqUF9mZzZkQ1dkRXBSdlNqU182MHBB?oc=5",
-      "source": "LINE TODAY",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
       "id": "52dc402ecc1426631a84",
       "title": "日本國立高等專門學校機構與龍華科大交流 考察半導體技術培育基地 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tM1dtN2lISWN1N21KWm9KdlBvbzBEaTBmbDlBN3lFWWlNWDcwb3NWMUVvTlhBRnRnMEZIMGdZa0dtR1dvTVNWOUN3T0NwX0VQbXc?oc=5",
@@ -533,15 +533,6 @@
       "title": "校園通職場！龍華科大搭起人才媒合橋梁 13校友企業回娘家攬新血 - 桃園電子報",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TW83cWRma2hjUHp0WE1CZmpxV0tpX1Y0SkZOLTlpT2FXSE5pd3hHMjlxYjdlSXNUNmdVQXo0NkZadTJoWFdOcEJWWFU?oc=5",
       "source": "桃園電子報",
-      "published_at": "2026-12-03T08:00:00+00:00",
-      "flag": "一般",
-      "matched_terms": []
-    },
-    {
-      "id": "1a5557f1eebcdc6da32f",
-      "title": "校園通職場！龍華科大搭起人才媒合橋梁13校友企業回娘家攬新血| 桃園電子報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aVV9id2tCTmZrZkFoWjdzTEl1YXVXNDVhTzk4eWswMVhRNDRBMGRIUWhSMzhkb2lLQnl1bEdUSmo0ZVZtMFlIVW43NHNrQjd2WWFnbWFB?oc=5",
-      "source": "LINE TODAY",
       "published_at": "2026-12-03T08:00:00+00:00",
       "flag": "一般",
       "matched_terms": []
